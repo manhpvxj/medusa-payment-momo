@@ -1,6 +1,6 @@
 {
   "name": "medusa-payment-momo",
-  "version": "0.0.1",
+  "version": "0.1.0",
   "description": "A plugin for Momo payments",
   "author": "manhpvxj",
   "license": "MIT",
@@ -18,7 +18,7 @@
     "medusa"
   ],
   "scripts": {
-    "build": "cross-env npm run clean && tsc -p tsconfig.json",
+    "build": "node init && cross-env npm run clean && tsc -p tsconfig.json",
     "clean": "cross-env ./node_modules/.bin/rimraf dist",
     "prepare": "cross-env NODE_ENV=production npm run build",
     "prepublishOnly": "cross-env NODE_ENV=production tsc --build",
