@@ -1,5 +1,4 @@
 /dist
-.env
 .DS_Store
 /uploads
 /node_modules
@@ -24,3 +23,4 @@ build
 !.yarn/releases
 !.yarn/sdks
 !.yarn/versions
+config.bat

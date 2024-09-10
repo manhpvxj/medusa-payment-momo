@@ -18,7 +18,7 @@
     "medusa"
   ],
   "scripts": {
-    "build": "cross-env npm run clean && tsc -p tsconfig.json",
+    "build": "node init && cross-env npm run clean && tsc -p tsconfig.json",
     "clean": "cross-env ./node_modules/.bin/rimraf dist",
     "prepare": "cross-env NODE_ENV=production npm run build",
     "prepublishOnly": "cross-env NODE_ENV=production tsc --build",
@@ -27,7 +27,7 @@
   },
   "dependencies": {
     "axios": "^1.6.2",
-    "body-parser": "^1.19.0",
+    "body-parser": "^2.0.0",
     "cors": "^2.8.5",
     "dotenv": "16.3.1",
     "express": "^4.17.2",
